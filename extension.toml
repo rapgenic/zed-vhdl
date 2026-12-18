@@ -12,5 +12,5 @@ name = "VHDL LS"
 language = "VHDL"
 
 [grammars.vhdl]
-repository = "https://github.com/alemuller/tree-sitter-vhdl"
-commit = "a3b2d84990527c7f8f4ae219c332c00c33d2d8e5"
+repository = "https://github.com/jpt13653903/tree-sitter-vhdl"
+commit = "2c1f70a3d2fdfb5828fb87d11df58822a1d642bd"
